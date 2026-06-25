@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Prompt Genie
 
 Prompt Genie is a college minor project for AI prompt optimization. It includes a clean React + Vite frontend, an Express backend, and integration with the Google Gemini API.
@@ -36,3 +37,6 @@ npm run dev
 ```
 
 4. Open the frontend at `http://localhost:5173`.
+=======
+# prompt-optimizer
+>>>>>>> 703e2462eb32ae28b57661e2a8c47371a95c4ec9
